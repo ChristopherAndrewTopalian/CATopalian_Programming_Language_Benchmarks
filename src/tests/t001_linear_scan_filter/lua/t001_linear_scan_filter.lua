@@ -33,6 +33,8 @@ print("Script finished!")
 print("Press Enter to exit...")
 io.read()
 
+-- ".\rtc-2.1.0-x64\bin\rtc.exe" -s t001_linear_scan_filter.lua
+
 -- Lua    | Time: 50.000 ms | Matches: 166648 | Sum: 14573301.0
 
 -- Lua    | Time: 52.000 ms | Matches: 166648 | Sum: 14573301.0

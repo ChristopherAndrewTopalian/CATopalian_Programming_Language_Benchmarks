@@ -64,7 +64,7 @@ int main(void) {
 
 //==== ==== ==== ====//
 
-// gcc -std=c11 test_01_linear_scan_filter_benchmark.c -o our_test.exe -lm
+// gcc -std=c11 t001_linear_scan_filter.c -o our_test.exe -lm
 
 // TEST 001: 
 // C      | Time: 3.011 ms | Matches: 166648 | Sum: 14573301.0

@@ -3,8 +3,11 @@ Speed and Memory Testing of 7 Computer Languages, including C, C++, C#, JavaScri
 
 ---
 
-[test_01_linear_scan_filter_benchmark](src/test_01_linear_scan_filter_benchmark)
 
+
+[t001_linear_scan_filter](src/t001_linear_scan_filter)
+
+![chart_t001_linear_scan_filter](src/tests/t001_linear_scan_filter/z_results_and_reports/chart_t001_linear_scan_filter.png)
 
 ---
 
