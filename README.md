@@ -5,7 +5,7 @@ Speed and Memory Testing of 7 Computer Languages, including C, C++, C#, JavaScri
 
 
 
-[t001_linear_scan_filter](src/t001_linear_scan_filter)
+[t001_linear_scan_filter](src/tests/t001_linear_scan_filter)
 
 ![chart_t001_linear_scan_filter](src/tests/t001_linear_scan_filter/z_results_and_reports/chart_t001_linear_scan_filter.png)
 
