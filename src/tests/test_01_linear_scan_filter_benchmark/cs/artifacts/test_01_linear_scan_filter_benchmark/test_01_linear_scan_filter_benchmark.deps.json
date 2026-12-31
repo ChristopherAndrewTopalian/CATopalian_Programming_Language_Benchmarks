@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "test_01_linear_scan_filter_benchmark/1.0.0": {
+        "runtime": {
+          "test_01_linear_scan_filter_benchmark.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "test_01_linear_scan_filter_benchmark/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
