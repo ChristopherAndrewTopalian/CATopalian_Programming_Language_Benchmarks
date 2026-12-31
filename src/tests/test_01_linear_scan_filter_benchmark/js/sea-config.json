@@ -1,5 +1,0 @@
-{
-  "main": "test_01_linear_scan_filter_benchmark.js",
-  "output": "bench_js.exe",
-  "disableExperimentalSEAWarning": true
-}
